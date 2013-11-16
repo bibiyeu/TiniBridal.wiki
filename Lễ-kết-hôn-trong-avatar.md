@@ -8,4 +8,4 @@ Khu lễ đường được trang trí rất đẹp mắt
 Cô dâu và chú rể sẽ được Avatar cung cấp miễn phí lễ phục cưới tùy vào cấp độ
 Sau kết hôn sẽ có chỉ số cặp đôi, nhà chung, nhẫn cưới và cả baby nữa chứ >.<
 Buổi lễ kết hôn trên avatar của bạn có lộng lẫy, sang trọng bao nhiêu phụ thuộc vào số xu bạn chịu chi. Các bạn nam cố mà cày xu nhìu nhìu một chút để cho nàng thơ của mình có một ngày không thể nào quên đi nhé!
-Nguồn: http://gameavatar.net.vn/ket-hon-avatar
+Nguồn: gameavatar.net.vn
