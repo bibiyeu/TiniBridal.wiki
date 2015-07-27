@@ -1,0 +1,10 @@
+Ba Đình là một trong những quận chung tâm của thành phố Hà Nội, tập trung hầu hết các cơ quan nhà nước quan trọng của Việt Nam, với các địa danh văn hoá nổi tiếng như Lăng Chủ tịch Hồ Chí Minh, Quảng trường Ba Đình, Chùa Một Cột, Bảo tàng Hồ Chí Minh…..
+
+
+Tuy số lượng dân sinh sống tại quận Ba Đình so với các quận khác ít hơn nhưng phần lớn đều là các gia đình lâu năm, các cửa hàng quy mô với nhiều đồ vật quý hiếm phục vụ cho khách du lịch thăm quan. Vì thế, địa bàn này đòi hỏi cần một **[dịch vụ chuyển nhà trọn gói](http://chuyennhavanminh.com/)** gói vô cùng chuyên nghiệp, chất lượng cực tốt, có độ chính xác và tin cậy cao.
+Tuy số lượng không nhiều nhưng tính chất và số lượng mỗi quy trình chuyển nhà trọn gói tại quận Ba Đình lại rất cao, vì thế Văn Minh vẫn rất coi trọng và tập trung chăm sóc các khách hàng khu vực trọng yếu này.
+Cũng tuân thủ các bước trong một quy trình chuyển nhà trọn gói nói chung, nhưng [dịch vụ chuyển nhà trọn gói quận Ba Đình](http://chuyendonnhatrongoi.blogspot.com/2015/07/chuyen-nha-quan-ba-dinh.html) của Văn Minh sẽ có những điểm khác biệt như sau:
+Tiếp nhận thông tin khách hàng: Đối với các gia đình sinh sống lâu năm tại khu vực quận Ba Đình, phần lớn đều là các nhân viên công chức nhà nước, không có nhiều thời gian nên việc chuyển nhà yêu cầu phải nhanh chóng và thường tiến hành vào các ngày cuối tuần. Còn các hộ gia đình làm kinh doanh, buôn bán tại địa bàn quận Ba Đình sẽ yêu cầu một dịch vụ chuyển nhà cẩn thận, tỉ mỉ và tiến hành chủ yếu vào các ngày trong tuần, tránh ngày nghỉ và ngày lễ.
+Khảo sát và báo giá: Đây là khâu quan trọng nhất đối của [dịch vụ chuyển nhà quận Ba Đình](http://chuyennhavanminh.com/dich-vu-chuyen-nha-tron-goi-quan-ba-dinh) bởi dân sinh đều là các gia đình lâu năm và các cửa hàng kinh doanh lớn phục vụ khách thăm quan, do đó số lượng và giá trị mỗi đồ vật đều rất cao, nhiều.
+Ký hợp đồng và tiến hành chuyển nhà: Khâu này đòi hỏi các nhân viên chuyển nhà phải làm việc thật chuyên nghiệp và nghiêm túc
+Chế độ hậu mãi sau chuyển nhà như tư vấn phong thuỷ đặt đồ đạc, bảo quản đồ đac
