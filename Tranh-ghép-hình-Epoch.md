@@ -1,0 +1,5 @@
+Trong các bộ [tranh ghép hình của Nhật](http://tinishop.info/tin-tuc/tranh-ghep-hinh-nhat-ban/) thì [tranh ghép hình Epoch](http://tinishop.info/tin-tuc/tranh-ghep-hinh-epoch/) được rất nhiều người ưa chuộng bởi chất lượng và sự chăm sóc khách hàng chu đáo, nó cũng là một trong những nhãn hiệu tranh ghép hình nổi tiếng nhất của Nhật được thế giới biết đến.
+Cũng như các bộ tranh ghép hình Nhật Bản khác, tranh ghép hình Epoch cũng mang hơi thở cuộc sống, văn hóa và con người Nhật.
+Các bộ tranh ghép hình Epoch đều được sản xuất theo công nghệ Nhật Bản, hàng nội địa chất lượng vượt trội hơn hẳn. Các miếng ghép đều chằn chặn, độ khít giữa các miếng ghép cực cao, hình ảnh đẹp, sắc nét. Bên trong mỗi hộp tranh ghép hình Epoch đều có sẵn một hộp keo và một giấy tích điểm kèm theo phiếu xin lại mảnh ghép khi bị mất. Do đó, quyền lợi của khách hàng luôn được đảm bảo cao nhất!
+Một số mẫu tranh ghép hình Epoch:
+tranh ghép hình epochtranh ghép hình epoch1tranh ghép hình epoch2tranh ghép hình epoch3
